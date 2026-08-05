@@ -10,7 +10,7 @@ Portable desktop‑программа для Windows, которая конве�
 На текущем этапе конвертация означает **замену номера формата** в атрибутах корневого элемента XML (атрибуты, содержащие `Форм`/`форм`).
 
 > Часть репозитория [windows-application](https://github.com/FoxDoCX/windows-application).  
-> Обсуждение приложения: [Discussions → NDS XML Converter](https://github.com/FoxDoCX/windows-application/discussions/categories/nds-xml-converter)
+> Обсуждение приложения: [Discussion #1 — NDS XML Converter](https://github.com/FoxDoCX/windows-application/discussions/1)
 
 ## Возможности
 

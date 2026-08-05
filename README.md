@@ -8,7 +8,7 @@
 
 | Приложение | Описание | Папка |
 |------------|----------|-------|
-| **NDS XML Converter** | Конвертер XML-отчетов НДС (5.06 → 5.11 / 5.12 / 5.13) | [`apps/nds-xml-converter`](apps/nds-xml-converter) |
+| **NDS XML Converter** | Конвертер XML-отчетов НДС (5.06 → 5.11 / 5.12 / 5.13) | [`apps/nds-xml-converter`](apps/nds-xml-converter) · [Discussion #1](https://github.com/FoxDoCX/windows-application/discussions/1) |
 
 ## Быстрый старт
 
