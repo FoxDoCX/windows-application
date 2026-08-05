@@ -1,0 +1,27 @@
+name: Feature request
+description: Предложить улучшение
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Приложение
+      options:
+        - nds-xml-converter
+        - другое
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Проблема / задача
+      description: Какую задачу решаем?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Предлагаемое решение
+    validations:
+      required: true

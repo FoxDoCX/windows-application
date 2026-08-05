@@ -1,0 +1,41 @@
+name: Build NDS XML Converter
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/nds-xml-converter/**"
+      - ".github/workflows/build-nds-xml-converter.yml"
+  pull_request:
+    paths:
+      - "apps/nds-xml-converter/**"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: apps/nds-xml-converter
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build portable exe
+        run: python -m PyInstaller --noconfirm NDS_XML_Converter.spec
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NDS_XML_Converter-windows
+          path: apps/nds-xml-converter/dist/NDS_XML_Converter.exe
+          if-no-files-found: error

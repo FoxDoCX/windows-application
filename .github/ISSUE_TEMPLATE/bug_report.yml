@@ -1,0 +1,41 @@
+name: Bug report
+description: Сообщить об ошибке в приложении
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Приложение
+      options:
+        - nds-xml-converter
+        - другое
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание
+      description: Что произошло и что ожидали
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1. Открыть ...
+        2. Нажать ...
+        3. Увидеть ошибку
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия / способ запуска
+      placeholder: exe / python main.py / commit hash
+  - type: textarea
+    id: logs
+    attributes:
+      label: Лог / скриншот
+      description: Текст из лога приложения или ссылка на скриншот
